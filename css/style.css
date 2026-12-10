@@ -10,3 +10,7 @@ header {
 body {
     background-color:lightgoldenrodyellow;
 }
+
+html {
+    scroll-behavior: smooth;
+}
