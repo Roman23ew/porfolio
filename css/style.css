@@ -5,6 +5,22 @@
 html, body {
     height: 100%;
 }
+nav{
+    background-color: hsla(102, 43%, 24%, 0.4);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+nav a{
+    text-decoration: none;
+
+}
+nav a:hover{
+    color: lightgoldenrodyellow;
+}
 
 header {
     position: sticky;
@@ -33,9 +49,16 @@ section{
     justify-content: center;
     align-items: flex-start;
     border-radius: 20px;
+
 }
 
 section h2{
     padding: 10px;
 }
 
+/* use typescale to set font sizes for h1, h2, h3 */
+/* add some sort of a picture somewhere on your page */
+
+p{
+    line-height: 1.6;
+}
