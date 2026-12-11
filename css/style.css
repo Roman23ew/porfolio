@@ -56,8 +56,24 @@ section h2{
     padding: 10px;
 }
 
+h1{
+    font-size: 2.986rem;
+}
+
+h2{
+    font-size: 2.488rem;
+}
+
+h3{
+    font-size: 2.074rem;
+}
+
+h4{
+    font-size: 1.728rem;
+}
 /* use typescale to set font sizes for h1, h2, h3 */
 /* add some sort of a picture somewhere on your page */
+
 
 p{
     line-height: 1.6;
