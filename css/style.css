@@ -181,10 +181,16 @@ h4{
     font-size: 1.728rem;
     font-family: "Life Savers", serif;
 }
-/* use typescale to set font sizes for h1, h2, h3 */
-/* add some sort of a picture somewhere on your page */
-
 
 p{
     line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+    .cards_list .card_item {
+        width: 100%;
+    }
+    .flex_wrapper {
+        flex-direction: column;
+    }
 }
