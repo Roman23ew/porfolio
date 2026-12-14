@@ -4,34 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <link rel="stylesheet" type="text/css" href="../css/style.css"/>
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Life+Savers:wght@400;700;800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../css/style.css"/>
+</head>
 <body>
-</body>
     <header>
         <h1>Roman's Page</h1>
         <ion-icon name="flower-outline" size="large"></ion-icon>
-</head>
+        <nav>
+            <a href="#about_me"><ion-icon name="flower-outline" size="large"></ion-icon> About Me</a>
+            <a href="#skills"><ion-icon name="flower-outline" size="large"></ion-icon> Programming Languages</a>
+            <a href="#outside_of_school"><ion-icon name="flower-outline" size="large"></ion-icon> Outside of School</a>
+            <a href="#favorite_food"><ion-icon name="flower-outline" size="large"></ion-icon> Favorite Food</a>
+            <a href="#contact-email"><ion-icon name="flower-outline" size="large"></ion-icon> Contact</a>
+        </nav>
     </header>
     
     <main>
-        <nav>
-            <a href="#about_me">About Me</a>
-            <a href="#skills">Programming Languages</a>
-            <a href="#outside_of_school">Outside of School</a>
-            <a href="#favorite_food">Favorite Food</a>
-            <a href="#contact-email">Contact</a>
-        </nav>
-
         <section>
-            <h2 id="about_me">A little piece about me!</h2>
-            <p>Welcome to my website! I'm Roman, a Sophomore student in the Cambridge Rindge And Latin School. I came from the other counry because of the war in my own. I enjoyed watching some Soviet Union cartoons and tv shows when I was young.</p>
-            <p>I am excited to learn much more and hear from you!</p>
+            <div class="flex_wrapper">
+                <div class="text_item">
+                    <h2 id="about_me">A little piece about me!</h2>
+                    <p>Welcome to my website! I'm Roman, a Sophomore student in the Cambridge Rindge And Latin School. I came from the other counry because of the war in my own. I enjoyed watching some Soviet Union cartoons and tv shows when I was young.</p>
+                    <p>I am excited to learn much more and hear from you!</p>
+                </div>
+                <div class="photo_item">
+                    <img src="images/odesa.jpg" alt="Odesa">I was born here
+                </div>
+            </div>
+            
+            
         </section>
 
         
