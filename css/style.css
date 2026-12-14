@@ -69,12 +69,16 @@ html {
     scroll-behavior: smooth;
 }
 
+.favorite_food {
+    min-height: 500px;
+}
 .cards_list {
     display: flex;
     width: 100%;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 20px;
+    align-items: flex-start;
 }
 
 .cards_list .card_item {
@@ -83,11 +87,18 @@ html {
     flex-direction: column;
     background-color: bisque;
     border-radius: 20px;
-    padding: 15px;    
+    padding: 15px;   
+    transition: transform .3s; cursor: pointer;
+    align-self: flex-start;
 }
 
-.cards_list .card_item:active {
-    width: 600px;
+.cards_list .card_item:has(input:checked) { 
+    transform: scale(1.3);
+    z-index: 10; 
+    position: relative; 
+}
+.cards_list .card_item:has(input:checked) .card_description { 
+   display: block;
 }
 
 .card_item img {
@@ -109,6 +120,9 @@ html {
     font-size: 1.728rem;
 }
 
+.card_description{
+    display: none; 
+}
 .flex_wrapper {
     display: flex;
     justify-content: space-between;
