@@ -6,14 +6,17 @@
     <title>Portfolio</title>
     <link rel="stylesheet" type="text/css" href="../css/style.css"/>
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
-        <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
-    
-</head>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+
 <body>
 </body>
     <header>
         <h1>Roman's Page</h1>
         <ion-icon name="flower-outline" size="large"></ion-icon>
+</head>
     </header>
     
     <main>
@@ -53,19 +56,43 @@
     
     <section>
         <h2 id="favorite_food">Favorite Food:</h2>
-        <ul>
-            <li>Shashlik😋</li>
-            <li>Pelmeni</li>
-            <li>Pizza</li>
-            <li>Blinchiki with meat</li>
-            <li>Sushi</li>
-            <li>Burger</li>
-        </ul>
+        <div class="cards_list">
+            <div class="card_item">
+                <img src="images/shashlik.jpg" alt="shashlik">
+                <div class="card_title">Shashlik</div>
+                <div class="card_rating">🍖🍖🍖🍖🍖</div>
+            </div>
+            <div class="card_item">
+                <img src="images/pelmini.jpg" alt="pelmini">
+                <div class="card_title">Pelmeni</div>
+                <div class="card_rating">🥟🥟🥟🥟🥟</div>
+            </div>
+            <div class="card_item">
+                <img src="images/pizza.jpg" alt="pizza">
+                <div class="card_title">Pizza</div>
+                <div class="card_rating">🍕🍕🍕🍕🍕</div>
+            </div>
+            <div class="card_item">
+                <img src="images/blinchiki with meat.jpg" alt="blinchiki_with_meat">
+                <div class="card_title">Blinchiki with meat</div>
+                <div class="card_rating">🥞🥞🥞🥞🥞</div>
+            </div>
+            <div class="card_item">
+                <img src="images/shushi.jpg" alt="shushi">
+                <div class="card_title">Shushi</div>
+                <div class="card_rating">🍣🍣🍣🍣🍣</div>
+            </div>
+            <div class="card_item">
+                <img src="images/burger.jpg" alt="burger">
+                <div class="card_title">Burger</div>
+                <div class="card_rating">🍔🍔🍔🍔🍔</div>
+            </div>
+        </div>
     </section>
 
     <section id="contact-email">
         <a href="mailto:29rbaskov@cpsd.us">Reach me HERE</a>
-    </section>>
+    </section>
     </main>
 </body>
 </html>
