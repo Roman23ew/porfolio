@@ -4,31 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <link rel="stylesheet" type="text/css" href="../css/style.css"/>
     <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
-        <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
-    
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Life+Savers:wght@400;700;800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../css/style.css"/>
 </head>
 <body>
-</body>
     <header>
         <h1>Roman's Page</h1>
         <ion-icon name="flower-outline" size="large"></ion-icon>
+        <nav>
+            <a href="#about_me"><ion-icon name="flower-outline" size="large"></ion-icon> About Me</a>
+            <a href="#skills"><ion-icon name="flower-outline" size="large"></ion-icon> Programming Languages</a>
+            <a href="#outside_of_school"><ion-icon name="flower-outline" size="large"></ion-icon> Outside of School</a>
+            <a href="#favorite_food"><ion-icon name="flower-outline" size="large"></ion-icon> Favorite Food</a>
+            <a href="#contact-email"><ion-icon name="flower-outline" size="large"></ion-icon> Contact</a>
+        </nav>
     </header>
     
     <main>
-        <nav>
-            <a href="#about_me">About Me</a>
-            <a href="#skills">Programming Languages</a>
-            <a href="#outside_of_school">Outside of School</a>
-            <a href="#favorite_food">Favorite Food</a>
-            <a href="#contact-email">Contact</a>
-        </nav>
-
         <section>
-            <h2 id="about_me">A little piece about me!</h2>
-            <p>Welcome to my website! I'm Roman, a Sophomore student in the Cambridge Rindge And Latin School. I came from the other counry because of the war in my own. I enjoyed watching some Soviet Union cartoons and tv shows when I was young.</p>
-            <p>I am excited to learn much more and hear from you!</p>
+            <div class="flex_wrapper">
+                <div class="text_item">
+                    <h2 id="about_me">A little piece about me!</h2>
+                    <p>Welcome to my website! I'm Roman, a Sophomore student in the Cambridge Rindge And Latin School. I came from the other counry because of the war in my own. I enjoyed watching some Soviet Union cartoons and tv shows when I was young.</p>
+                    <p>I am excited to learn much more and hear from you!</p>
+                </div>
+                <div class="photo_item">
+                    <img src="images/odesa.jpg" alt="Odesa">I was born here
+                </div>
+            </div>
+            
+            
         </section>
 
         
@@ -53,19 +62,73 @@
     
     <section>
         <h2 id="favorite_food">Favorite Food:</h2>
-        <ul>
-            <li>Shashlik😋</li>
-            <li>Pelmeni</li>
-            <li>Pizza</li>
-            <li>Blinchiki with meat</li>
-            <li>Sushi</li>
-            <li>Burger</li>
-        </ul>
+        <div class="cards_list favorite_food">
+            <label class="card_item">
+                <input type="checkbox" hidden>
+                <img src="images/shashlik.jpg" alt="shashlik">
+                <div class="card_title">Shashlik</div>
+                <div class="card_rating">🍖🍖🍖🍖🍖</div>
+                <div class="card_description">
+                    Shashlik (also spelled shashlyk or shashlick) is a traditional dish of marinated meat chunks threaded onto skewers and
+                    grilled over wood or charcoal embers. Popular across Eastern Europe, the Caucasus, and Central Asia, it is closely related to—and
+                    often compared with—shish kebab.
+                </div>
+            </label>
+            <label class="card_item">
+                <input type="checkbox" hidden>
+                <img src="images/pelmini.jpg" alt="pelmini">
+                <div class="card_title">Pelmeni</div>
+                <div class="card_rating">🥟🥟🥟🥟🥟</div>
+                <div class="card_description">
+                    Pelmeni (singular: pelmen) are small, savory dumplings—traditionally filled with seasoned raw meat and wrapped in thin,
+                    unleavened dough — are widely eaten across Eastern Europe
+                </div>
+            </label>
+            <label class="card_item">
+                <input type="checkbox" hidden>
+                <img src="images/pizza.jpg" alt="pizza">
+                <div class="card_title">Pizza</div>
+                <div class="card_rating">🍕🍕🍕🍕🍕</div>
+                <div class="card_description">
+                    Pizza is a baked dish made of flattened bread dough topped with sauce, cheese, and various savory ingredients like meats, vegetables,
+                     and herbs. It originated in Naples, Italy, before spreading worldwide.
+                </div>
+            </label>
+            <label class="card_item">
+                <input type="checkbox" hidden>
+                <img src="images/blinchiki with meat.jpg" alt="blinchiki_with_meat">
+                <div class="card_title">Blinchiki with meat</div>
+                <div class="card_rating">🥞🥞🥞🥞🥞</div>
+                <div class="card_description">
+                    Blinchiki with meat (often called meat blini or blinchiki s myasom) are thin, crepe-like pancakes folded or rolled around a savory 
+                    filling of cooked minced meat—usually beef, pork, chicken, or a mix—and seasoned onions.
+                </div>
+            </label>
+            <label class="card_item">
+                <input type="checkbox" hidden>
+                <img src="images/shushi.jpg" alt="shushi">
+                <div class="card_title">Shushi</div>
+                <div class="card_rating">🍣🍣🍣🍣🍣</div>
+                <div class="card_description">
+                    Sushi is a traditional Japanese dish built around vinegared rice (seasoned with rice vinegar, sugar, and salt) paired with toppings or fillings like seafood,
+                     vegetables, or cooked ingredients. The word actually refers to the seasoned rice itself rather than raw fish, and sushi doesn't always contain raw seafood.
+                </div>
+            </label>
+            <label class="card_item">
+                <input type="checkbox" hidden>
+                <img src="images/burger.jpg" alt="burger">
+                <div class="card_title">Burger</div>
+                <div class="card_rating">🍔🍔🍔🍔🍔</div>
+                <div class="card_description">
+                    A burger (short for hamburger) is a sandwich made with a cooked patty—most often ground beef—served inside a sliced bun or bread roll.
+                </div>
+            </label>
+        </div>
     </section>
 
     <section id="contact-email">
         <a href="mailto:29rbaskov@cpsd.us">Reach me HERE</a>
-    </section>>
+    </section>
     </main>
 </body>
 </html>
