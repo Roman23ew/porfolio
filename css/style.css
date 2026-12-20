@@ -124,6 +124,11 @@ html {
 .card_description{
     display: none; 
 }
+
+.program_list .card_item img{
+    object-fit: contain;
+
+}
 .flex_wrapper {
     display: flex;
     justify-content: space-between;
