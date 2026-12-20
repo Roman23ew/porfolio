@@ -67,6 +67,7 @@ body {
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 138px;
 }
 
 .favorite_food {
@@ -146,6 +147,28 @@ html {
     object-position: center;
     border-radius: 10px;
 }
+
+.video_item  {
+    width: 640px;
+    float: left;
+    border-radius: 20px;
+    padding: 15px;
+    border: 2px solid lightgoldenrodyellow;
+    font-size: 1.728rem;
+    font-family: "Life Savers", serif;
+    align-self: flex-start;
+
+}
+
+.video_item video {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    aspect-ratio: 14 / 9;
+    object-fit: cover;        
+    object-position: center;
+}
 section{
     background-color: hsla(102, 43%, 24%, 0.4);
     margin: 10px;
@@ -183,9 +206,14 @@ h4{
 }
 
 p{
+    font-size: 1rem;
     line-height: 1.4;
+    padding-bottom: 0.5rem;
 }
 
+ul {
+    padding-left: 19px;
+}
 @media (max-width: 768px) {
     .cards_list .card_item {
         width: 100%;

@@ -18,6 +18,7 @@
         <nav>
             <a href="#about_me"><ion-icon name="flower-outline" size="large"></ion-icon> About Me</a>
             <a href="#skills"><ion-icon name="flower-outline" size="large"></ion-icon> Programming Languages</a>
+            <a href="#project"><ion-icon name="flower-outline" size="large"></ion-icon> Project</a>
             <a href="#outside_of_school"><ion-icon name="flower-outline" size="large"></ion-icon> Outside of School</a>
             <a href="#favorite_food"><ion-icon name="flower-outline" size="large"></ion-icon> Favorite Food</a>
             <a href="#contact-email"><ion-icon name="flower-outline" size="large"></ion-icon> Contact</a>
@@ -41,94 +42,123 @@
         </section>
 
         
-    <section>
-        <h2 id="skills">Programming Languages</h2>
-        <ul>
-            <li>Python</li>
-            <li>Html</li>
-            <li>Css</li>
-        </ul>
-    </section>
+        <section>
+            <h2 id="skills">Programming Languages</h2>
+            <ul>
+                <li>Python</li>
+                <li>Html</li>
+                <li>Css</li>
+            </ul>
+        </section>
 
-    <section>
-        <h2 id="outside_of_school">Stuff I'm doing outside of school</h2>
-        <ul>
-            <li>Currently playing<a href="https://en.wikipedia.org/wiki/Control_(video_game)"> Contol </a> it's very awesome game and highly recommended</li>
-            <li>I'm a part of cross country team since the freshmen year</li>
-            <li>Watching Youtube</li>
-            <li>Reading books</li>
-        </ul>
-    </section>
+        <section>
+            <div class="flex_wrapper">
+                <div class="text_item">
+                    <h2 id="project">My own Project</h2>
+                    <p>This is my AP CSP final project for AP Exam.</p>
+                    <p>There were no specific topic for the assignment and I thought to write my own calculator for my money spending.</p>
+                    <p>I input my expenses within a weekday and type of groceries I got. As a result, program is giving 3 types of information:
+                        <ul>
+                            <li>The cost for each day</li>
+                            <li>Spend on products</li>
+                            <li>Total coast</li>
+                        </ul>
+                    </p>
+                    <p>According to the assigment, we had to use conditional statements, loop statements, multi-level lists, and functions. I also added 
+                        error handling for entering data.
+                    </p>
+                </div>
+                <div class="video_item">
+                    <video controls width="640" poster="images/create_task_poster.jpg">
+                        <source src="videos/create_project_python.mp4" type="video/mp4">
+                        Your browser doesn't support HTML video.
+                        <a href="videos/create_project_python.mp4">Download the video</a>
+                    </video>
+                </div>
+            </div>
+        
+
+        </section>
+
+        <section>
+            <h2 id="outside_of_school">Stuff I'm doing outside of school</h2>
+            <ul>
+                <li>Currently playing<a href="https://en.wikipedia.org/wiki/Control_(video_game)"> Contol </a> it's very awesome game and highly recommended</li>
+                <li>I'm a part of cross country team since the freshmen year</li>
+                <li>Watching Youtube</li>
+                <li>Reading books</li>
+            </ul>
+        </section>
     
-    <section>
-        <h2 id="favorite_food">Favorite Food:</h2>
-        <div class="cards_list favorite_food">
-            <label class="card_item">
-                <input type="checkbox" hidden>
-                <img src="images/shashlik.jpg" alt="shashlik">
-                <div class="card_title">Shashlik</div>
-                <div class="card_rating">🍖🍖🍖🍖🍖</div>
-                <div class="card_description">
-                    Shashlik (also spelled shashlyk or shashlick) is a traditional dish of marinated meat chunks threaded onto skewers and
-                    grilled over wood or charcoal embers. Popular across Eastern Europe, the Caucasus, and Central Asia, it is closely related to—and
-                    often compared with—shish kebab.
-                </div>
-            </label>
-            <label class="card_item">
-                <input type="checkbox" hidden>
-                <img src="images/pelmini.jpg" alt="pelmini">
-                <div class="card_title">Pelmeni</div>
-                <div class="card_rating">🥟🥟🥟🥟🥟</div>
-                <div class="card_description">
-                    Pelmeni (singular: pelmen) are small, savory dumplings—traditionally filled with seasoned raw meat and wrapped in thin,
-                    unleavened dough — are widely eaten across Eastern Europe
-                </div>
-            </label>
-            <label class="card_item">
-                <input type="checkbox" hidden>
-                <img src="images/pizza.jpg" alt="pizza">
-                <div class="card_title">Pizza</div>
-                <div class="card_rating">🍕🍕🍕🍕🍕</div>
-                <div class="card_description">
-                    Pizza is a baked dish made of flattened bread dough topped with sauce, cheese, and various savory ingredients like meats, vegetables,
-                     and herbs. It originated in Naples, Italy, before spreading worldwide.
-                </div>
-            </label>
-            <label class="card_item">
-                <input type="checkbox" hidden>
-                <img src="images/blinchiki with meat.jpg" alt="blinchiki_with_meat">
-                <div class="card_title">Blinchiki with meat</div>
-                <div class="card_rating">🥞🥞🥞🥞🥞</div>
-                <div class="card_description">
-                    Blinchiki with meat (often called meat blini or blinchiki s myasom) are thin, crepe-like pancakes folded or rolled around a savory 
-                    filling of cooked minced meat—usually beef, pork, chicken, or a mix—and seasoned onions.
-                </div>
-            </label>
-            <label class="card_item">
-                <input type="checkbox" hidden>
-                <img src="images/shushi.jpg" alt="shushi">
-                <div class="card_title">Shushi</div>
-                <div class="card_rating">🍣🍣🍣🍣🍣</div>
-                <div class="card_description">
-                    Sushi is a traditional Japanese dish built around vinegared rice (seasoned with rice vinegar, sugar, and salt) paired with toppings or fillings like seafood,
-                     vegetables, or cooked ingredients. The word actually refers to the seasoned rice itself rather than raw fish, and sushi doesn't always contain raw seafood.
-                </div>
-            </label>
-            <label class="card_item">
-                <input type="checkbox" hidden>
-                <img src="images/burger.jpg" alt="burger">
-                <div class="card_title">Burger</div>
-                <div class="card_rating">🍔🍔🍔🍔🍔</div>
-                <div class="card_description">
-                    A burger (short for hamburger) is a sandwich made with a cooked patty—most often ground beef—served inside a sliced bun or bread roll.
-                </div>
-            </label>
-        </div>
-    </section>
+        <section>
+            <h2 id="favorite_food">Favorite Food:</h2>
+            <div class="cards_list favorite_food">
+                <label class="card_item">
+                    <input type="checkbox" hidden>
+                    <img src="images/shashlik.jpg" alt="shashlik">
+                    <div class="card_title">Shashlik</div>
+                    <div class="card_rating">🍖🍖🍖🍖🍖</div>
+                    <div class="card_description">
+                        Shashlik (also spelled shashlyk or shashlick) is a traditional dish of marinated meat chunks threaded onto skewers and
+                        grilled over wood or charcoal embers. Popular across Eastern Europe, the Caucasus, and Central Asia, it is closely related to—and
+                        often compared with—shish kebab.
+                    </div>
+                </label>
+                <label class="card_item">
+                    <input type="checkbox" hidden>
+                    <img src="images/pelmini.jpg" alt="pelmini">
+                    <div class="card_title">Pelmeni</div>
+                    <div class="card_rating">🥟🥟🥟🥟🥟</div>
+                    <div class="card_description">
+                        Pelmeni (singular: pelmen) are small, savory dumplings—traditionally filled with seasoned raw meat and wrapped in thin,
+                        unleavened dough — are widely eaten across Eastern Europe
+                    </div>
+                </label>
+                <label class="card_item">
+                    <input type="checkbox" hidden>
+                    <img src="images/pizza.jpg" alt="pizza">
+                    <div class="card_title">Pizza</div>
+                    <div class="card_rating">🍕🍕🍕🍕🍕</div>
+                    <div class="card_description">
+                        Pizza is a baked dish made of flattened bread dough topped with sauce, cheese, and various savory ingredients like meats, vegetables,
+                        and herbs. It originated in Naples, Italy, before spreading worldwide.
+                    </div>
+                </label>
+                <label class="card_item">
+                    <input type="checkbox" hidden>
+                    <img src="images/blinchiki with meat.jpg" alt="blinchiki_with_meat">
+                    <div class="card_title">Blinchiki with meat</div>
+                    <div class="card_rating">🥞🥞🥞🥞🥞</div>
+                    <div class="card_description">
+                        Blinchiki with meat (often called meat blini or blinchiki s myasom) are thin, crepe-like pancakes folded or rolled around a savory 
+                        filling of cooked minced meat—usually beef, pork, chicken, or a mix—and seasoned onions.
+                    </div>
+                </label>
+                <label class="card_item">
+                    <input type="checkbox" hidden>
+                    <img src="images/shushi.jpg" alt="shushi">
+                    <div class="card_title">Shushi</div>
+                    <div class="card_rating">🍣🍣🍣🍣🍣</div>
+                    <div class="card_description">
+                        Sushi is a traditional Japanese dish built around vinegared rice (seasoned with rice vinegar, sugar, and salt) paired with toppings or fillings like seafood,
+                        vegetables, or cooked ingredients. The word actually refers to the seasoned rice itself rather than raw fish, and sushi doesn't always contain raw seafood.
+                    </div>
+                </label>
+                <label class="card_item">
+                    <input type="checkbox" hidden>
+                    <img src="images/burger.jpg" alt="burger">
+                    <div class="card_title">Burger</div>
+                    <div class="card_rating">🍔🍔🍔🍔🍔</div>
+                    <div class="card_description">
+                        A burger (short for hamburger) is a sandwich made with a cooked patty—most often ground beef—served inside a sliced bun or bread roll.
+                    </div>
+                </label>
+            </div>
+        </section>
 
-    <section id="contact-email">
-        <a href="mailto:29rbaskov@cpsd.us">Reach me HERE</a>
-    </section>
+        <section id="contact-email">
+            <a href="mailto:29rbaskov@cpsd.us">Reach me HERE</a>
+        </section>
     </main>
 </body>
 </html>
